@@ -18,8 +18,13 @@ Skill | Lvl. 1 | Lvl. 2 | Lvl. 3
 Skill | Lvl. 1 | Lvl. 2 | Lvl. 3
 --- | --- | --- | ---
 ![](http://l2j.ru/img/icons/skill0342.png) | Deal pure damage equals 50% of consumable HP | Deal pure damage equals 75% of consumable HP | Deal pure damage equals 100% of consumable HP
-![](http://l2j.ru/img/icons/skill0439.png) | Reroute the projectile spell casted on you to your selected target. Effect stops after take spell touch. Delay anim: 1.75 | Reroute the projectile spell casted on you to your selected target. Effect stops after take spell touch. Delay anim: 1.25 | Reroute the projectile spell casted on you to your selected target. Effect stops after take spell touch. Delay anim: 0.5
+![](http://l2j.ru/img/icons/skill0439.png) | Reroute the projectile spell casted on you to your selected target. Effect stops after take spell touch. Delay anim: 2 sec. | Reroute the projectile spell casted on you to your selected target. Effect stops after take spell touch. Delay anim: 1.3 sec. | Reroute the projectile spell casted on you to your selected target. Effect stops after take spell touch. Delay anim: 0.5
 ![](http://l2j.ru/img/icons/skill0353.png) | Target loose their ability to cast skills for 10 sec. | Target loose their ability to cast skills for 30 sec. | Target loose their ability to cast skills for 60 sec.
 # Parameters
 ###### Learneable on 40/43/46/49/52/55/58/61/64/67/70/73/76/79/82 Lvl's
-Можно изучить параметры STR,DEX,CON и т.д. увеличивая их на 1 ед.
+Icon | Effect
+--- | ---
+![](http://l2j.ru/img/icons/skill3123.png) | Increase all parameters for +1
+# Trait
+###### Gives in startt of battle, primary function of class
+![](http://l2j.ru/img/icons/skill0763.png) Feel my revenge! - каждый раз получая урон вы набираете очки отмщения, которые можно высвободить применив способность. Способность при этом получит доп. бонусы. После применения способности или высвобождения (нажав на этот скилл) все очки теряются. Если ваш обидчик погибает в любом конце карты, вы получаете 50 очков. Максимальное кол-во = 100. Юз скила приведёт к бафу Vengeance Blood увеличивающему P.Atk/Atk.Spd/Run Spd на % зависящий от того, сколько очков было. Способность уходит в перезарядку на 120 сек.
